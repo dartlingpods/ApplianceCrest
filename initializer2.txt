@@ -1,0 +1,18 @@
+elisteel generator 19 19 10 7 5 2 false 1 1
+mardraug icebox 28 28 14 7 5 1 false 1 2
+pardrom icebox 27 27 15 6 5 1 false 6 1
+fynn kettle 19 19 14 7 5 1 false 7 2
+synn kettle 19 19 13 8 5 1 false 8 2
+vienna vacuum 23 23 14 7 5 1 false 8 1
+delphi vacuum 22 22 15 6 5 1 false 10 1
+bread toaster 22 22 14 7 6 2 false 10 2
+fred toaster 23 23 15 7 5 2 false 3 7
+gabriel purifier 19 19 9 7 5 1 false 1 7
+aberron engine 27 27 15 7 0 2 false 14 10
+gormer chest 23 23 11 6 3 1 false 12 11
+gorber chest 22 22 12 5 3 1 false 11 9
+elia pot 17 17 13 4 5 1 false 10 10 3 12
+stithe broom 20 20 9 11 7 1 false 14 12
+terber harp 15 15 10 4 1 2 false 2 7
+erbert harp 15 16 9 3 2 2 false 4 7
+trebor harp 14 14 11 1 2 2 false 2 9
